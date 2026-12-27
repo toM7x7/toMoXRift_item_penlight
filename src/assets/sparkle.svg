@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="864" viewBox="0 0 512 864">
+  <defs><path id="s" fill="#fff" d="M0-53 Q4-6 43 0 Q4 6 0 53 Q-4 6-43 0 Q-4-6 0-53"/></defs>
+  <use href="#s" transform="translate(256 725) scale(1.04)"/>
+  <use href="#s" transform="translate(306 660) scale(.44)"/>
+  <use href="#s" transform="translate(209 789) scale(.3)"/>
+  <use href="#s" transform="translate(214 122) scale(.6)"/>
+  <use href="#s" transform="translate(273 67) scale(.3)"/>
+  <use href="#s" transform="translate(478 672) scale(.6)"/>
+  <use href="#s" transform="translate(33 176) scale(.56)"/>
+</svg>

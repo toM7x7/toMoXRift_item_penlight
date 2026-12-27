@@ -1,0 +1,10 @@
+{
+  "item": {
+    "distDir": "./dist",
+    "buildCommand": "npm run build",
+    "title": "星振りペンライト",
+    "description": "両手で振ったり、友達と1本ずつ分けたりできる星のペンライト。VRでは持ち手をもう片方の手で握って引き離すと2本に。PCでは1.5秒長押しで2本になり、自動で縦に振れます。",
+    "thumbnailPath": "thumbnail.png",
+    "ignore": ["**/*.map", "**/*.d.ts", "**/index.html"]
+  }
+}
